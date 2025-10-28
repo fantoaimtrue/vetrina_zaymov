@@ -1,0 +1,5 @@
+{
+  "name": "MFO Aggregator",
+  "description": "A modern web application that acts as an aggregator for microfinance organizations, helping users find and apply for loans by submitting a simple form.",
+  "requestFramePermissions": []
+}

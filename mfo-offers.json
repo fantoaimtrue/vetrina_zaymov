@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "БыстроДеньги",
+    "logoUrl": "https://picsum.photos/seed/fastmoney/100/100",
+    "maxAmount": 30000,
+    "term": "до 30 дней",
+    "rate": "от 0% в день",
+    "approvalChance": 95,
+    "applyUrl": "#"
+  },
+  {
+    "id": 2,
+    "name": "Займер",
+    "logoUrl": "https://picsum.photos/seed/zaymer/100/100",
+    "maxAmount": 30000,
+    "term": "до 21 дня",
+    "rate": "0% первый займ",
+    "approvalChance": 97,
+    "applyUrl": "#"
+  },
+  {
+    "id": 3,
+    "name": "МаниМен",
+    "logoUrl": "https://picsum.photos/seed/moneyman/100/100",
+    "maxAmount": 80000,
+    "term": "до 18 недель",
+    "rate": "от 0.5% в день",
+    "approvalChance": 92,
+    "applyUrl": "#"
+  },
+  {
+    "id": 4,
+    "name": "еКапуста",
+    "logoUrl": "https://picsum.photos/seed/ekapusta/100/100",
+    "maxAmount": 30000,
+    "term": "до 21 дня",
+    "rate": "первый займ бесплатно",
+    "approvalChance": 96,
+    "applyUrl": "#"
+  },
+  {
+    "id": 5,
+    "name": "Webbankir",
+    "logoUrl": "https://picsum.photos/seed/webbankir/100/100",
+    "maxAmount": 15000,
+    "term": "до 30 дней",
+    "rate": "от 0.8% в день",
+    "approvalChance": 90,
+    "applyUrl": "#"
+  },
+  {
+    "id": 6,
+    "name": "CreditPlus",
+    "logoUrl": "https://picsum.photos/seed/creditplus/100/100",
+    "maxAmount": 15000,
+    "term": "до 20 дней",
+    "rate": "0% на первый займ",
+    "approvalChance": 93,
+    "applyUrl": "#"
+  }
+]
